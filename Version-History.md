@@ -1,5 +1,7 @@
 This page contains the version history of Trap. 
 
+This page contains the version history of Trap. 
+
 <h2>1.2.0</h2>
  <ul>
  <li><b>A major deadlock condition has been resolved</b>. When connecting more than 50 Trap transports during a
@@ -10,17 +12,17 @@ This page contains the version history of Trap.
  </ul>
  <h3>Interface Changes</h3>
  <ul>
- <li>Introduced the <code><a href="../../../../com/ericsson/research/trap/utils/Callback.html">Callback</a></code> interface that provides the caller the ability
+ <li>Introduced the <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/utils/Callback.html">Callback</a></code> interface that provides the caller the ability
  to decide whether a call is synchronous or asynchronous. It is recommended that callers use asynchronous mode
  whenever possible.
- <li> <code><a href="../../../../com/ericsson/research/trap/TrapEndpoint.html#isAlive(long)">isAlive(long)</a></code> has been changed to use a
- <code><a href="../../../../com/ericsson/research/trap/utils/Callback.html">Callback</a></code> return value instead of a synchronous method.
- <li> <code><a href="../../../../com/ericsson/research/trap/spi/TrapMessage.html">TrapMessage</a></code> format has been rearranged to free up more bits in the
+ <li> <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/TrapEndpoint.html#isAlive(long)">isAlive(long)</a></code> has been changed to use a
+ <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/utils/Callback.html">Callback</a></code> return value instead of a synchronous method.
+ <li> <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/spi/TrapMessage.html">TrapMessage</a></code> format has been rearranged to free up more bits in the
  protocol.
  <li>TrapIDs have been converted from long to String variables, and are now communicated during initial handshake. The
  TrapID field in regular messages has been deprecated.
- <li>New properties <code><a href="../../../../com/ericsson/research/trap/TrapChannel.html#ID_MAX">ID_MAX</a></code> and
- <code><a href="../../../../com/ericsson/research/trap/TrapChannel.html#ID_MIN">ID_MIN</a></code> specify the allowable channel IDs. Note that ID_MIN represents
+ <li>New properties <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/TrapChannel.html#ID_MAX">ID_MAX</a></code> and
+ <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/TrapChannel.html#ID_MIN">ID_MIN</a></code> specify the allowable channel IDs. Note that ID_MIN represents
  the control channel and should not be used. These properties will track future changes in maximum allowable channels
  on Trap.
  </ul>
@@ -30,10 +32,10 @@ This page contains the version history of Trap.
  <li>This uses WebRTC as its inspiration for the connectivity. Trap will perform mutual authentication on both peers
  before opening the connection.
  <li>As of 1.2.0, the JavaScript implementation is not yet available.
- <li>The <code><a href="../../../../com/ericsson/research/trap/TrapPeer.html">TrapPeer</a></code> interface extends TrapEndpoint by adding a new, out of band,
+ <li>The <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/TrapPeer.html">TrapPeer</a></code> interface extends TrapEndpoint by adding a new, out of band,
  channel. To establish mutual authentication, Trap will use the out of band channel provided by the developer to
  establish the connection.
- <li> <code><a href="../../../../com/ericsson/research/trap/spi/TrapTransportDelegate.html">TrapTransportDelegate</a></code> objects now have an additional callback method to
+ <li> <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/spi/TrapTransportDelegate.html">TrapTransportDelegate</a></code> objects now have an additional callback method to
  note that they need data transported over to the other side for peer to peer identification.
  </ul>
  <h3>1.1.8</h3>
@@ -60,14 +62,14 @@ This page contains the version history of Trap.
  </ul>
  <h3>1.1.5</h3>
  <ul>
- <li>Added <code><a href="../../../../com/ericsson/research/trap/TrapEndpoint.html#getTransportAuthenticationContexts()">getTransportAuthenticationContexts()</a></code> as well as
- corresponding <code><a href="../../../../com/ericsson/research/trap/spi/TrapTransport.html#getAuthenticationContext()">getAuthenticationContext()</a></code>,
- <code><a href="../../../../com/ericsson/research/trap/spi/TrapTransport.html#getAuthenticationContext(java.util.Collection<java.lang.String>)">getAuthenticationContext(java.util.Collection)</a></code> and
- <code><a href="../../../../com/ericsson/research/trap/spi/TrapTransport.html#getAuthenticationKeys()">getAuthenticationKeys()</a></code> to allow applications to access details
+ <li>Added <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/TrapEndpoint.html#getTransportAuthenticationContexts()">getTransportAuthenticationContexts()</a></code> as well as
+ corresponding <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/spi/TrapTransport.html#getAuthenticationContext()">getAuthenticationContext()</a></code>,
+ <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/spi/TrapTransport.html#getAuthenticationContext(java.util.Collection<java.lang.String>)">getAuthenticationContext(java.util.Collection)</a></code> and
+ <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/spi/TrapTransport.html#getAuthenticationKeys()">getAuthenticationKeys()</a></code> to allow applications to access details
  of the transport connections. This information is useful for, among other things, logging, UI and other elements, but
- is not a replacement for <code><a href="../../../../com/ericsson/research/trap/auth/TrapAuthentication.html">TrapAuthentication</a></code>.
+ is not a replacement for <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/auth/TrapAuthentication.html">TrapAuthentication</a></code>.
  <li>Added new indexed Package Scanner, with improved documentation. See
- <code><a href="../../../../com/ericsson/research/trap/utils/PackageScanner.html">PackageScanner</a></code> for an overview.
+ <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/utils/PackageScanner.html">PackageScanner</a></code> for an overview.
  <li><b>Android:</b> Kitkat (4.4) broke the Android Package Scanner. Pending fix, proper package scanning will not
  work again. Class index is included with trap-android.jar, but note that if package scanner is used for external
  classes, a new index is required.
@@ -75,7 +77,7 @@ This page contains the version history of Trap.
  </ul>
  <h3>1.1.4</h3>
  <ul>
- <li>Added TLS configuration, support and examples. See <code><a href="../../../../com/ericsson/research/trap/examples/TLSEchoServer.html">TLSEchoServer</a></code> and
+ <li>Added TLS configuration, support and examples. See <code><a href="https://ericssonresearch.github.io/trap/trap-api/apidocs/reference/com/ericsson/research/trap/examples/TLSEchoServer.html">TLSEchoServer</a></code> and
  accompanying files.
  </ul>
  <h3>1.1.3</h3>

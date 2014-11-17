@@ -1,6 +1,13 @@
 This page contains the version history of Trap. 
 
-This page contains the version history of Trap. 
+## 1.3.0
+First public release! Trap is now open source.
+
+- Redid `synchronized` blocks, ensuring consistent synchronisation across all code.
+- Removed old debug code, printouts.
+- Added license, moving everything to GitHub.
+
+_The following old version history is kept for posterity_
 
 <h2>1.2.0</h2>
  <ul>
@@ -142,11 +149,6 @@ This page contains the version history of Trap.
  </ul>
  </li>
  <li><strong>Added</strong> the ability to download Trap configuration as part of the setup.<br />
- <ul>
- <li>When creating a Trap client in Java, a URL such as <a href="http://sandbox.warpjs.net/Core-Gateway-View/trap.txt"
- class="external-link" rel="nofollow">http://sandbox.warpjs.net/Core-Gateway-View/trap.txt</a> can be supplied instead
- of a fixed configuration string. Trap will download the configuration from there.</li>
- </ul>
  </li>
  <li><strong>Added</strong> JDKLoggerConfig class to use Java logging.<br />
  <ul>

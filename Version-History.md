@@ -7,7 +7,7 @@ First public release! Trap is now open source.
 - Removed old debug code, printouts.
 - Added license, moving everything to GitHub.
 
-_The following old version history is kept for posterity_
+_The following old version history is kept to allow current users to track the changes. These versions cannot be downloaded._
 
 <h2>1.2.0</h2>
  <ul>

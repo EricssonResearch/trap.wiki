@@ -1,5 +1,31 @@
 This page contains the version history of Trap. 
 
+## 1.4.0
+Added NanoHTTPD as new default HTTP server transport for Trap.
+
+## New Features
+- Replaced com.sun.HttpServer with NanoHTTPD in the default Trap distribution. (The old http-server-sun package is still available). The Trap port of NanoHTTPD uses nio-based sockets, and supports asynchronous request/responses using Response.setAsync()
+- Trap Hosted Objects for NanoHTTPD can use a Request/Response interface to produce a fully functional web hosting solution.
+
+### Interface Changes
+- Callback now has an isDone() method to check if it has been called.
+- Configuration has a getConfig() method added to get the configuration as Map<String, String> for easier integration.
+
+### Bug Fixes
+- Fixed a number of issues in NanoHTTPD that would produce incorrect results with different Input/Output Streams
+- The Trap NanoHTTPD port further supports WebSocket Upgrade to the Trap WebSocket implementation.
+- Fixed several edge cases of Trap's NIO implementation that could cause lost packets.
+- Fixed incorrect reference to Sonatype OSS repository. Trap Snapshots are now easily included.
+- Fixed some potential deadlocks in Trap and HTTP transports.
+- Fixed a data loss issue in NioInputStream
+- Fixed a lost notification in Nio2Socket
+- Removed invalid Content-Length check in HTTP client
+- Print stack trace when HTTPSesison exits invalidly
+- Added chunked POST tests.
+- Misc. logging fixes in the tests
+- Fixed reported URI on nano/hosting transport
+- Fixed an issue with delayed replies on nano longpoll
+
 ## 1.3.0
 First public release! Trap is now open source.
 

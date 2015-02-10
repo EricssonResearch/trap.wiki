@@ -1,9 +1,18 @@
 This page contains the version history of Trap. 
 
+## 1.4.1
+This is a bugfix and maintenance release of 1.4.
+
+- GET requests with zero body would report a ChunkedInputStream incorrectly. They will now report a `null` body instead.
+- Response.setData(null) would throw a NullPointerException instead of clearing the body. Fix'd.
+- CORSUtil wasn't properly doing its only job. Fixed.
+- Continued rework of NanoHTTPD. Replaced the hacked sessions with proper interfaces.
+- Fixed #19, #20 and #21
+
 ## 1.4.0
 Added NanoHTTPD as new default HTTP server transport for Trap.
 
-## New Features
+### New Features
 - Replaced com.sun.HttpServer with NanoHTTPD in the default Trap distribution. (The old http-server-sun package is still available). The Trap port of NanoHTTPD uses nio-based sockets, and supports asynchronous request/responses using Response.setAsync()
 - Trap Hosted Objects for NanoHTTPD can use a Request/Response interface to produce a fully functional web hosting solution.
 

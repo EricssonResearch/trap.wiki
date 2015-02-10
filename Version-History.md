@@ -10,6 +10,8 @@ This is a bugfix and maintenance release of 1.4.
 - Fixed reported URI on nano/hosting transport
 - Fixed an issue with delayed replies on nano longpoll
 - Moved nano/http to content-length instead of chunked encoding
+- NHTTPD will consume a message body if the handler does not; this fixes an issue where pipelined HTTP would be reading an old message body
+- NHTTPD headers are cleared between requests.
 
 ## 1.4.0
 Added NanoHTTPD as new default HTTP server transport for Trap.

@@ -1,5 +1,12 @@
 This page contains the version history of Trap. 
 
+## 1.4.2
+This is a bugfix and maintenance release of 1.4
+
+- WebSocket SSL client would not properly get a security context with some valid certificates
+- ClientHTTPTransport could deadlock in some circumstances
+- Improved performance of URI caching and utility methods
+
 ## 1.4.1
 This is a bugfix and maintenance release of 1.4.
 
